@@ -73,7 +73,7 @@ jobs:
           node-version: "20"
 
       - name: Install thumbnail dependencies
-        run: npm install --no-save --no-package-lock sharp@0.33.5
+        run: npm install --no-save --no-package-lock sharp@0.35.6
 
       - name: Generate files and push
         env:
